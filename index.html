@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Paquita Lingerie — Boutique chic à prix doux</title>
+  <meta name="description" content="Paquita Lingerie : lingerie et homewear sélectionnés avec soin, arrivages réguliers et quantités limitées. Expédition rapide, paiement sécurisé."/>
+  <meta name="theme-color" content="#a46b79"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+
+  <style id="critical-css">
+    /* Fallback minimal (si le fichier CSS n’est pas chargé) */
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:#fff;color:#101114}
+    .container{max-width:1120px;margin:0 auto;padding:0 18px}
+    .topbar,.header{border-bottom:1px solid #ece7ea}
+    .hero{padding:56px 0}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:.75rem 1rem;border-radius:999px;border:1px solid #ece7ea;text-decoration:none}
+    .btn.primary{background:#a46b79;color:#fff;border-color:transparent}
+  </style>
+</head>
+
+<body class="lang-fr">
+<div id="page" class="page-index">
+  <!-- prestashop: {hook h='displayNav1'} -->
+  <header id="header" class="header" role="banner">
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <p class="topbar__note">
+          <span class="dot"></span>
+          Livraison offerte dès 69€ • Expédition sous 24h (selon stock) • Stocks limités
+        </p>
+        <div class="topbar__actions">
+          <a class="chip" href="#avis" aria-label="Aller aux avis">⭐ 4,8/5</a>
+          <a class="chip" href="#contact" aria-label="Aller au contact">Nous écrire</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav">
+      <div class="container nav__inner">
+        <a class="brand" href="#accueil" aria-label="Retour accueil">
+          <img class="brand__logo" alt="Paquita Lingerie" src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27180%27%20height%3D%2744%27%20viewBox%3D%270%200%20180%2044%27%3E%0A%3Crect%20rx%3D%2712%27%20width%3D%27180%27%20height%3D%2744%27%20fill%3D%27%23fff%27/%3E%0A%3Cpath%20d%3D%27M22%2030c6-1%2010-6%2010-12S28%207%2022%208c-5%201-8%206-8%2011s3%2012%208%2011Z%27%20fill%3D%27%23a46b79%27/%3E%0A%3Ctext%20x%3D%2744%27%20y%3D%2728%27%20font-family%3D%27Inter%27%20font-size%3D%2714%27%20fill%3D%27%23111%27%3EPaquita%20Lingerie%3C/text%3E%0A%3C/svg%3E"/>
+        </a>
+
+        <nav class="menu" aria-label="Navigation principale">
+          <a href="#accueil">Accueil</a>
+          <a href="#collections">Collections</a>
+          <a href="#selection">Sélection</a>
+          <a href="#avis">Avis</a>
+          <a href="#faq">FAQ</a>
+          <a class="menu__cta" href="https://paquita-lingerie.fr/boutique/" target="_blank" rel="noopener">Voir la boutique</a>
+        </nav>
+
+        <div class="nav__right">
+          <!-- prestashop: {$urls.pages.my_account} -->
+          <button class="iconbtn" type="button" id="openSearch" aria-label="Rechercher">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm11 3-6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+
+          <button class="cartbtn" type="button" id="openCart" aria-label="Ouvrir le panier">
+            <span class="cartbtn__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 7h14l-2 8H8L7 7Zm0 0L6 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+            </span>
+            <span class="cartbtn__text">Panier</span>
+            <span class="cartbtn__count" id="cartCount" aria-live="polite">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- prestashop: {hook h='displayNav2'} -->
+  </header>
+
+  <main id="wrapper" class="wrapper" role="main">
+    <!-- prestashop: {block name='content'} -->
+    <section id="accueil" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="kicker">DESTOCKAGE TOUTE L’ANNÉE • Quantités ultra limitées</p>
+          <h1>Lingerie &amp; homewear chic, sélectionnés avec soin.</h1>
+          <p class="lead">
+            Des pièces <strong>neuves avec étiquette</strong>, des arrivages réguliers et des prix doux.
+            Du confort pour tous les jours, de l’élégance pour les grands soirs.
+          </p>
+
+          <div class="hero__ctas">
+            <a class="btn btn--primary" href="#selection">Découvrir la sélection</a>
+            <a class="btn btn--ghost" href="#collections">Voir les collections</a>
+          </div>
+
+          <ul class="hero__bullets">
+            <li>Livraison offerte dès <strong>69€</strong> (France métropolitaine &amp; Corse)</li>
+            <li>Paiement sécurisé (CB / PayPal)</li>
+            <li>Stocks limités : une pièce peut partir en quelques minutes</li>
+          </ul>
+        </div>
+
+        <div class="hero__media" aria-hidden="true">
+          <div class="heroCard">
+            <div class="heroCard__img">
+              <img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22920%22%20height%3D%22720%22%20viewBox%3D%220%200%20920%20720%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22g%22%20cx%3D%2230%25%22%20cy%3D%2220%25%22%20r%3D%2285%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f8e7ec%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f2f4ff%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22l%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23a46b79%22%20stop-opacity%3D%22.35%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%237f4a58%22%20stop-opacity%3D%22.12%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22920%22%20height%3D%22720%22%20rx%3D%2236%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22720%22%20cy%3D%22160%22%20r%3D%22110%22%20fill%3D%22url%28%23l%29%22/%3E%0A%20%20%3Ccircle%20cx%3D%22210%22%20cy%3D%22190%22%20r%3D%22150%22%20fill%3D%22url%28%23l%29%22/%3E%0A%20%20%3Cpath%20d%3D%22M140%20520c90-130%20190-210%20320-240%20150-35%20300%2040%20320%20170%2020%20140-120%20240-270%20220-150-20-250-70-370-150Z%22%20fill%3D%22url%28%23l%29%22/%3E%0A%20%20%3Cpath%20d%3D%22M260%20260c60-70%20120-70%20180%200%2060-70%20120-70%20180%200%22%20fill%3D%22none%22%20stroke%3D%22%237f4a58%22%20stroke-opacity%3D%22.45%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22/%3E%0A%20%20%3Cpath%20d%3D%22M270%20310c0%20170%2090%20250%20190%20280%20100-30%20190-110%20190-280%22%20fill%3D%22none%22%20stroke%3D%22%237f4a58%22%20stroke-opacity%3D%22.35%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22/%3E%0A%3C/svg%3E">
+            </div>
+            <div class="heroCard__meta">
+              <span class="badge">Arrivage</span>
+              <div class="heroCard__title">Nuit &amp; Homewear</div>
+              <div class="heroCard__sub">Nuisettes, pyjamas, déshabillés — douceur &amp; tenue parfaite.</div>
+            </div>
+          </div>
+
+          <div class="heroStats">
+            <div class="stat">
+              <div class="stat__n">-75%</div>
+              <div class="stat__t">sur des pièces sélectionnées</div>
+            </div>
+            <div class="stat">
+              <div class="stat__n">24h</div>
+              <div class="stat__t">préparation rapide (selon stock)</div>
+            </div>
+            <div class="stat">
+              <div class="stat__n">4,8/5</div>
+              <div class="stat__t">avis clients (moyenne)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Collections</h2>
+          <p>Trois univers pour trouver rapidement votre style : confort, silhouette, évasion.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <a class="card card--link" href="#selection">
+            <div class="card__icon">🌙</div>
+            <h3>Nuit &amp; Homewear</h3>
+            <p>Soie, coton, dentelle : un confort premium, pensé pour durer.</p>
+          </a>
+          <a class="card card--link" href="#selection">
+            <div class="card__icon">✨</div>
+            <h3>Lingerie &amp; Sous-vêtements</h3>
+            <p>Soutiens-gorge, bodies, ensembles : maintien et élégance au quotidien.</p>
+          </a>
+          <a class="card card--link" href="#selection">
+            <div class="card__icon">🏖️</div>
+            <h3>Balnéaire</h3>
+            <p>Maillots et pièces de plage : coupes flatteuses, finitions soignées.</p>
+          </a>
+        </div>
+
+        <div class="note">
+          <strong>À savoir :</strong> nos stocks sont limités par nature. Si une taille vous convient, nous conseillons de ne pas attendre.
+        </div>
+      </div>
+    </section>
+
+    <section id="selection" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Sélection du moment</h2>
+          <p>Une sélection éditoriale (exemples) : cliquez “Ajouter” pour tester le panier.</p>
+        </div>
+
+        <!-- prestashop: {hook h='displayHome'} -->
+        <div class="products" id="productsGrid" aria-live="polite"></div>
+
+        <div class="section__split">
+          <div class="panel">
+            <h3>Guide express des tailles</h3>
+            <p>Pour une première commande en toute sérénité : mesures, coupe et conseils.</p>
+
+            <ul class="bullets">
+              <li>Mesurez votre tour de dos (sous poitrine) et votre tour de poitrine.</li>
+              <li>Entre deux tailles ? privilégiez le confort pour le homewear.</li>
+              <li>Pour un body, tenez compte de la longueur buste + hanches.</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>Comparatif matières</h3>
+            <p>Un tableau simple pour choisir selon vos envies.</p>
+
+            <div class="tableWrap" role="region" aria-label="Tableau comparatif matières" tabindex="0">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Matière</th>
+                    <th>Sensation</th>
+                    <th>Idéal pour</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Soie</td>
+                    <td>Très douce, thermorégulatrice</td>
+                    <td>Nuit premium, cadeau</td>
+                  </tr>
+                  <tr>
+                    <td>Coton</td>
+                    <td>Respirant, facile d’entretien</td>
+                    <td>Quotidien, pyjamas</td>
+                  </tr>
+                  <tr>
+                    <td>Dentelle</td>
+                    <td>Délicate, élégante</td>
+                    <td>Déshabillés, ensembles</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="avis" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Avis clients</h2>
+          <p>Une expérience d’achat simple : sélection, panier, paiement, livraison.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <figure class="quote">
+            <blockquote>“La qualité est au rendez-vous, et l’envoi a été très rapide. J’ai adoré le tombé du satin.”</blockquote>
+            <figcaption>— Claire, Nice</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“Conseils au top pour la taille. Les finitions sont vraiment jolies, je recommanderai.”</blockquote>
+            <figcaption>— Sarah, Ajaccio</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“Super rapport style/prix, on sent la sélection. Coup de cœur sur le homewear.”</blockquote>
+            <figcaption>— Marion, Paris</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>FAQ</h2>
+          <p>Les réponses aux questions les plus fréquentes.</p>
+        </div>
+
+        <div class="faq">
+          <details open>
+            <summary>Les produits sont-ils neufs ?</summary>
+            <div class="faq__content">
+              Oui : nous proposons des pièces neuves avec étiquette d’origine. Les quantités sont limitées, ce qui permet des prix très attractifs.
+            </div>
+          </details>
+          <details>
+            <summary>Quels sont les délais d’expédition ?</summary>
+            <div class="faq__content">
+              Nous préparons les commandes rapidement (souvent sous 24h ouvrées selon stock). Un suivi est communiqué dès l’expédition.
+            </div>
+          </details>
+          <details>
+            <summary>La livraison est-elle offerte ?</summary>
+            <div class="faq__content">
+              La livraison est offerte dès 69€ d’achat (France métropolitaine et Corse). Pour les autres cas, le tarif est indiqué au panier.
+            </div>
+          </details>
+          <details>
+            <summary>Puis-je retourner un article ?</summary>
+            <div class="faq__content">
+              Les modalités exactes dépendent de la boutique officielle. Sur cette démo, le panier est simulé : cliquez “Voir la boutique” pour consulter les conditions en vigueur.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Contact</h2>
+          <p>Besoin d’un conseil taille ou d’un avis sur une matière ? Écrivez-nous.</p>
+        </div>
+
+        <div class="contactCard">
+          <div>
+            <h3>Paquita Lingerie</h3>
+            <p class="muted">Boutique de lingerie chic à prix doux — arrivages réguliers.</p>
+            <div class="contactLinks">
+              <a class="btn btn--soft" href="https://paquita-lingerie.fr/" target="_blank" rel="noopener">Site officiel</a>
+              <a class="btn btn--soft" href="https://www.instagram.com/paquitalingerie.fr/" target="_blank" rel="noopener">Instagram</a>
+              <a class="btn btn--soft" href="https://www.facebook.com/Paquitalingerie" target="_blank" rel="noopener">Facebook</a>
+            </div>
+          </div>
+
+          <div class="contactHint">
+            <div class="contactHint__row">
+              <span class="ico">🛍️</span>
+              <span>Accès direct aux catégories : Nuit &amp; Homewear, Lingerie, Balnéaire.</span>
+            </div>
+            <div class="contactHint__row">
+              <span class="ico">🔒</span>
+              <span>Paiement sécurisé &amp; suivi d’expédition.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- /prestashop: {block name='content'} -->
+  </main>
+
+  <footer id="footer" class="footer" role="contentinfo">
+    <!-- prestashop: {hook h='displayFooter'} -->
+    <div class="container footer__grid">
+      <div>
+        <div class="footer__brand">Paquita Lingerie</div>
+        <p class="muted">Lingerie chic à prix doux, toute l’année. Sélection exigeante, quantités limitées.</p>
+        <p class="muted small">© <span id="year"></span> — Démo one‑page (structure inspirée e‑commerce).</p>
+      </div>
+
+      <div>
+        <div class="footer__title">Catégories</div>
+        <ul class="footer__links">
+          <li><a href="#collections">Nuit &amp; Homewear</a></li>
+          <li><a href="#collections">Lingerie &amp; Sous‑vêtements</a></li>
+          <li><a href="#collections">Balnéaire</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer__title">Liens utiles</div>
+        <ul class="footer__links">
+          <li><a href="https://paquita-lingerie.fr/boutique/" target="_blank" rel="noopener">Boutique</a></li>
+          <li><a href="https://paquita-lingerie.fr/" target="_blank" rel="noopener">Site officiel</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer__title">Réseaux</div>
+        <ul class="footer__links">
+          <li><a href="https://www.instagram.com/paquitalingerie.fr/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/Paquitalingerie" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<div class="drawer" id="searchDrawer" aria-hidden="true">
+  <div class="drawer__backdrop" data-close="search"></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Recherche">
+    <div class="drawer__head">
+      <div class="drawer__title">Recherche</div>
+      <button class="iconbtn" type="button" data-close="search" aria-label="Fermer">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <form class="search" onsubmit="return false;">
+      <label class="srOnly" for="q">Rechercher</label>
+      <input id="q" type="search" placeholder="nuisette, pyjama, body, maillot…" autocomplete="off"/>
+      <button class="btn btn--primary" type="button" id="doSearch">Rechercher</button>
+      <p class="muted small">Astuce : tapez “soie” ou “dentelle”. (Démo locale)</p>
+    </form>
+
+    <div class="search__results" id="searchResults"></div>
+  </div>
+</div>
+
+<div class="drawer" id="cartDrawer" aria-hidden="true">
+  <div class="drawer__backdrop" data-close="cart"></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Panier">
+    <div class="drawer__head">
+      <div class="drawer__title">Votre panier</div>
+      <button class="iconbtn" type="button" data-close="cart" aria-label="Fermer">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="cart">
+      <div class="cart__items" id="cartItems"></div>
+      <div class="cart__summary">
+        <div class="cart__row">
+          <span>Sous-total</span>
+          <strong id="cartSubtotal">0,00 €</strong>
+        </div>
+        <div class="cart__row muted">
+          <span>Livraison</span>
+          <span>calculée au checkout</span>
+        </div>
+        <button class="btn btn--primary btn--full" type="button" id="checkoutBtn">
+          Passer la commande
+        </button>
+        <p class="muted small">
+          Ceci est une démonstration front (panier en localStorage). Pour acheter, utilisez le site officiel.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script defer src="./main.js"></script>
+</body>
+</html>
